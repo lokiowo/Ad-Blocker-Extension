@@ -1,0 +1,11 @@
+:root[data-lean-blocker-active="1"] :is([data-ad-slot], .ad-banner, #top-ad, ins.adsbygoogle, [data-ad-client^="ca-pub-"], [id^="div-gpt-ad-"], iframe[id^="google_ads_iframe_"], .ad-container[data-ad-unit], [data-advertisement-id]) {
+  display: none !important;
+}
+
+:root[data-lean-blocker-active="1"][data-lean-blocker-tibiu] :is(#chapterSmartAdSlot, .tibiu-smart-ad, [data-tibiu-smart-ad], [data-tibiu-ad-host]) {
+  display: none !important;
+}
+
+:root[data-lean-blocker-active="1"][data-lean-blocker-bili] :is(#slide_ad, .slide-ad-exp, .video-page-game-card-small, .adcard-content, .ad-report, .bili-dyn-ads, .video-page-card-small:has(a[href*="//cm.bilibili.com/"]), .bili-video-card:has(a[href*="//cm.bilibili.com/"])) {
+  display: none !important;
+}

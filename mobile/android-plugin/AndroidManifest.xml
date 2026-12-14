@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.lean.contentfilter" android:versionName="0.2.0" android:versionCode="2">
+ <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="35"/>
+ <uses-permission android:name="com.samsung.android.sbrowser.permission.CONTENTBLOCKER"/>
+ <application android:theme="@android:style/Theme.Material.Light.NoActionBar" android:label="轻净广告过滤" android:allowBackup="false">
+  <meta-data android:name="com.samsung.android.sbrowser.contentBlocker.interfaceVersion" android:value="API_1.0"/>
+  <activity android:name=".Setup" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity><provider android:name=".Rules" android:authorities="local.lean.contentfilter.contentBlocker.contentProvider" android:exported="true"/>
+ </application>
+</manifest>
+

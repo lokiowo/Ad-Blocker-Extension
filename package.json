@@ -1,0 +1,11 @@
+{
+  "name": "lean-blocker",
+  "version": "0.5.1",
+  "private": true,
+  "scripts": {
+    "rules": "node scripts/rules.mjs",
+    "test": "node --test tests/*.test.cjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": { "playwright": "1.62.1" }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>Lean Blocker</title>
+<style>
+  * {box-sizing:border-box}
+  body {width:284px;margin:0;padding:17px;color:#163832;background:#fafbf9;font:13px/1.5 system-ui,sans-serif}
+  header,label,section {display:flex;align-items:center;justify-content:space-between}
+  header {color:#246c58;font-weight:700;font-size:14px;margin-bottom:16px}
+  header span,small {color:#64746f;font-weight:400;font-size:12px}
+  label {font-size:16px;font-weight:600;cursor:pointer}
+  input {margin:0;appearance:none;width:38px;height:22px;padding:3px;background:#929e9c;border-radius:20px;cursor:pointer}
+  input:before {content:'';display:block;background:white;width:16px;height:16px;border-radius:50%}
+  input:checked {background:#087a56} input:checked:before {transform:translateX(16px)}
+  input:disabled {opacity:.5} section {margin:15px 0 6px;padding:11px 10px;background:#eaf3ef;border-radius:9px}
+  button {font:inherit;cursor:pointer;border:0;background:none;color:#04684c;padding:3px}
+  button:hover {text-decoration:underline} #error {color:#97450d} #error:empty {display:none}
+  footer {margin-top:12px;border-top:1px solid #dae4df;padding-top:10px} footer button {padding:2px 0}
+  #site {border-top:1px solid #dae4df;margin-top:12px;padding-top:10px}
+  #host {display:block;overflow-wrap:anywhere;font-weight:600}
+  #pause {margin:6px 0 3px;border:1px solid #c2d9d0;border-radius:6px;padding:5px 9px}
+  #pause:disabled {color:#75847e;cursor:default}
+  details {margin-top:10px;overflow-wrap:anywhere} summary {cursor:pointer}
+  :is(#list,#items) div {display:flex;align-items:center;justify-content:space-between;gap:6px}
+  :is(#list,#items) button {flex:none} #siteNote {display:block}
+  #pick {background:#07674e;color:white;padding:6px 10px;border-radius:6px;margin:6px 0 3px}
+  #pick:disabled {opacity:.45} #net {display:block;font-weight:600;margin-bottom:4px}
+  #items,#list {max-height:140px;overflow:auto} section{gap:6px} #refresh{flex:none}
+</style>
+<header>Lean Blocker <span id="version"></span></header>
+<label><span id="status">正在同步…</span><input id="switch" type="checkbox" role="switch" aria-label="全局拦截" disabled></label>
+<div id="site" hidden><span id="host"></span><button id="pause"></button> <button id="pick">点选屏蔽</button><details id="manual" hidden><summary id="total"></summary><div id="items"></div></details><small id="siteNote"></small></div>
+<details id="exceptions" hidden><summary id="summary"></summary><div id="list"></div></details>
+<section><div><span id="net"></span><span id="count" aria-live="polite">正在读取本页…</span></div><button id="refresh">更新统计</button></section>
+<small>网络统计为本次加载以来浏览器记录的阻断命中。</small>
+<p role="alert" id="error"></p><button id="retry" hidden>重试</button>
+<footer><small>切换后，已加载的资源可能需要刷新页面才能更新。</small><br><button id="reload">刷新当前页</button></footer>
+<script src="popup.js"></script>
+</html>

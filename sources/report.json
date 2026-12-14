@@ -1,0 +1,18 @@
+{
+  "inputs": {
+    "china": "9840b8360fcbf3b4ad265fd2d0945ec22101013f22822f91b2a0981dbb065199",
+    "adservers": "7b0e6da1198d49e28ca66ed53a5c92a895f48a2975875917db8aa82437eeb2d3",
+    "allowlist": "bde64b1d292b91dfe5769e1adacad7a43179b76647a159cbc1e8a852de6782ea"
+  },
+  "chinaLines": 17840,
+  "chinaDomainCandidates": 5952,
+  "chinaDomainsRetained": 5868,
+  "sourceRules": 53366,
+  "exceptionLines": 1601,
+  "unsupported": 708,
+  "omitted": 145,
+  "redundant": 17,
+  "domains": 52496,
+  "localRules": 4,
+  "totalRules": 109
+}

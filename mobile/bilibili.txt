@@ -1,0 +1,8 @@
+bilibili.com###slide_ad
+bilibili.com##.slide-ad-exp
+bilibili.com##.video-page-game-card-small
+bilibili.com##.adcard-content
+bilibili.com##.ad-report
+bilibili.com##.bili-dyn-ads
+bilibili.com##.video-page-card-small:has(a[href*="//cm.bilibili.com/"])
+bilibili.com##.bili-video-card:has(a[href*="//cm.bilibili.com/"])

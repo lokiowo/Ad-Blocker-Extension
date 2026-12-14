@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Lean Blocker",
+  "version": "0.5.1",
+  "description": "网络请求拦截与页面元素隐藏，悬浮球一键切换全局开关。",
+  "permissions": ["declarativeNetRequest", "declarativeNetRequestFeedback", "storage"],
+  "background": { "service_worker": "src/worker.js" },
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "ads", "enabled": true, "path": "rules/ads.json" }]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["src/hide.css"],
+      "js": ["src/site.js", "src/picker.js", "src/content.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/floatball.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": { "default_popup": "src/popup.html" }
+}
+

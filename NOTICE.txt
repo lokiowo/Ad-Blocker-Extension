@@ -1,0 +1,19 @@
+EasyList attribution and adaptation notice
+
+The EasyList authors (https://easylist.to/)
+Source revision 931b359687a58eb3d8feea1146d3ad4007d9e3c5
+https://github.com/easylist/easylist/tree/931b359687a58eb3d8feea1146d3ad4007d9e3c5/easylist
+Files: easylist_adservers.txt and easylist_allowlist.txt
+License selection: Creative Commons Attribution-ShareAlike 3.0 Unported
+https://creativecommons.org/licenses/by-sa/3.0/
+Upstream terms: https://easylist.to/pages/licence.html
+
+Lean Blocker filtered the ad server list to plain DNS names, omitted named exception targets,
+removed redundant entries and grouped the result into third-party subresource DNR rules.
+The source snapshots and adapted rule data in rules/ads.json are distributed under CC BY-SA 3.0.
+The extension code is separate from the rule data. No endorsement is implied.
+
+EasyList China, The EasyList authors (https://easylist.to/)
+https://github.com/easylist/easylistchina/blob/9240849c8221c769fbe8faa7a2695fb74447d7c0/easylistchina.txt
+Snapshot sources/easylist_china.txt and adapted data use the same CC BY-SA 3.0 terms above.
+Only plain domain blocks and named network exception targets are considered.

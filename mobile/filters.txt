@@ -1,0 +1,8 @@
+||comic.tibiu.net/advert/chapter_smart.js^$script
+||js.mbidadm.com^$script,subdocument,domain=comic.tibiu.net
+||vitting.org^$script,subdocument,domain=comic.tibiu.net
+||miserly-wrap.com^$script,subdocument,domain=comic.tibiu.net
+comic.tibiu.net###chapterSmartAdSlot
+comic.tibiu.net##.tibiu-smart-ad
+comic.tibiu.net##[data-tibiu-smart-ad]
+comic.tibiu.net##[data-tibiu-ad-host]
